@@ -8,9 +8,9 @@ Convert Blogfa HTML templates into installable WordPress themes.
 ## نصب و اجرا
 
 ```bash
-git clone https://github.com/USERNAME/blogfa2wp.git
-cd blogfa2wp
-python blogfa2wp.py example/sample.html --name "Green Test" --author "Your Name" --out output
+git clone https://github.com/farbeliever/blogfa-2-wp.git
+cd blogfa-2-wp
+python blogfa2wp.py example/sample.html --name "Green Test" --author "YokabedPeymanPour" --out output
 ```
 
 خروجی:
